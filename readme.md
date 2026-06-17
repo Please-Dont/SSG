@@ -1,0 +1,1 @@
+This is a repository for my Static Site Generator, created whilst completing the Boot.dev course
